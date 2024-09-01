@@ -1,0 +1,56 @@
+# Dependencies - do not push
+node_modules/
+aarohan/node_modules/
+.pnp
+.pnp.js
+
+# Python
+venv/
+aarohan_backend/venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Environment and secrets - never push
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+
+# React build
+aarohan/build/
+
+# Database (optional: remove this line if you want to commit db for dev)
+aarohan_backend/db.sqlite3
+
+# IDE / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+Thumbs.db
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Testing / coverage
+coverage/
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Static collected (Django)
+aarohan_backend/staticfiles/
